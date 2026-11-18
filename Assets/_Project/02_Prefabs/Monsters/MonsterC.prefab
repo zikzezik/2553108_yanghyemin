@@ -250,11 +250,11 @@ MonoBehaviour:
   hitFrameTimes: []
   deathFrameTimes: []
   attack1Sfx:
-    clip: {fileID: 8300000, guid: bc5da74bcfb16544ca2f0eb87acba661, type: 3}
+    clip: {fileID: 8300000, guid: c2b5648d8f0d988499ac935490ec0665, type: 3}
     volume: 1
     pitchVariance: 0.05
   attack2Sfx:
-    clip: {fileID: 8300000, guid: dfc8ac7346fd01549ae338b1d0ee082d, type: 3}
+    clip: {fileID: 8300000, guid: e60b77a7055dd794c938bea7430b85ea, type: 3}
     volume: 1
     pitchVariance: 0.05
   hitSfx:
