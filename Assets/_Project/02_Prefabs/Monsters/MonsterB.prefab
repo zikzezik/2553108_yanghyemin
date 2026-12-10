@@ -398,19 +398,18 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 5d39a9910805b2d4cacf9dbc85c0606b, type: 3}
   - {fileID: 21300000, guid: e34c8513d07e9c84ea16c324ea095e6c, type: 3}
   attack1EffectStartFrame: 4
-  attack1EffectOffset: {x: -1.85, y: 2.6, z: 0}
+  attack1EffectOffset: {x: -1.07, y: 2.08, z: 0}
   attack1EffectScale: {x: 0.9, y: 0.9, z: 1}
-  attack1DamageFrame: 15
+  attack1DamageFrame: 2
   attack2EffectRenderer: {fileID: 2680925471173150453}
   attack2EffectFrames:
   - {fileID: 21300000, guid: d6759c0dd4348ef43be48615c9292674, type: 3}
   - {fileID: 21300000, guid: 0845730eccfdba442b0c30b0b11d1718, type: 3}
   - {fileID: 21300000, guid: 6a08dce2c91df4e4e8b08438e98e8291, type: 3}
-  - {fileID: 21300000, guid: cfcca91f464e8b84393b476a16e2e55f, type: 3}
   attack2EffectStartFrame: 6
-  attack2EffectOffset: {x: -3.62, y: 0, z: 0}
+  attack2EffectOffset: {x: -1.63, y: 0.83, z: 0}
   attack2EffectScale: {x: 0.4, y: 0.4, z: 1}
-  attack2DamageFrame: 15
+  attack2DamageFrame: 4
   attack1Sfx:
     clip: {fileID: 8300000, guid: acb0e557213576744aa4039650fb52b8, type: 3}
     volume: 1
